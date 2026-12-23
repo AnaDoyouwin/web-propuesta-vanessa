@@ -1,0 +1,1 @@
+import{n as e,t}from"./ojos.C_8HfBLn.js";var n=document.querySelector(`[data-sofia-mira]`);if(n){e(n);let r=0,i=e=>{cancelAnimationFrame(r),r=requestAnimationFrame(()=>t(n,{x:e.clientX,y:e.clientY}))};addEventListener(`pointermove`,i,{passive:!0}),addEventListener(`pointerdown`,i,{passive:!0}),document.documentElement.addEventListener(`pointerleave`,()=>t(n))}
