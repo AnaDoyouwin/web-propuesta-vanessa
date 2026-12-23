@@ -1,0 +1,1 @@
+import{t as e}from"./tarde.dy_x5K05.js";e().then(({gsap:e,conMovimiento:t,alLlegarA:n})=>{e.matchMedia().add(t,()=>{e.utils.toArray(`[data-marcado]`).forEach(t=>{e.fromTo(t,{"--marca":`0%`},{"--marca":`100%`,duration:.6,delay:.25,ease:`power2.inOut`,scrollTrigger:n(t)})})})});

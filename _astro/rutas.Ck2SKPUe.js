@@ -1,0 +1,1 @@
+var e=`/web-propuesta-vanessa`.replace(/\/$/,``);function t(t){return t.startsWith(`/`)&&!t.startsWith(`//`)?`${e}${t}`:t}function n(t){return(e&&t.startsWith(e)?t.slice(e.length):t).replace(/\.html$/,``).replace(/\/index$/,``)||`/`}export{t as n,n as t};

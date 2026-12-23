@@ -1,1 +1,0 @@
-import{t as e}from"./tarde.DZbMQNFI.js";var t=document.querySelector(`[data-lineas-partida]`);t&&e().then(({gsap:e,conMovimiento:n,escritorio:r,alLlegarA:i})=>{e.matchMedia().add(`${n} and ${r}`,()=>{e.fromTo(t.querySelectorAll(`path`),{drawSVG:`0%`},{drawSVG:`100%`,duration:.7,ease:`power2.inOut`,scrollTrigger:i(t,{start:`top 88%`})})})});
